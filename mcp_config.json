@@ -1,0 +1,19 @@
+{
+  "mcpServers": {
+    "filesystem": {
+      "command": "npx",
+      "args": ["-y", "@modelcontextprotocol/server-filesystem", "."],
+      "disabled": false,
+      "disabledTools": []
+    },
+    "postman": {
+      "command": "npx",
+      "args": ["-y", "@postman/postman-mcp-server"],
+      "disabled": false,
+      "disabledTools": [],
+      "env": {
+        "POSTMAN_API_KEY": "tu-api-key-aqui"
+      }
+    }
+  }
+}
